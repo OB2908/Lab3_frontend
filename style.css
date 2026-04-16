@@ -1,0 +1,204 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF; 
+}
+nav {
+    position: sticky;
+    top: 0;         
+    z-index: 1000;
+    background-color: #D9D9D9; 
+    display: flex;
+    align-items: center;      
+    list-style: none;
+    padding: 0px 10px;    
+}
+html {
+  scroll-behavior: smooth;
+}
+.main-buttons {
+    background-color: #D9D9D9; 
+    display: flex;
+    gap: 150px; 
+    margin-left: 150px; 
+}
+.main-buttons a {
+    background-color: #D9D9D9;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 140%;
+    padding: 9.5px 6px;
+    text-decoration: none;
+    color: #000000;
+}
+.main-buttons a:active {
+    background-color: #a5a5a5;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 140%;
+    box-shadow: inset 0 2px 2px 0 #5a5a5a;
+    padding: 9.5px 6px;
+    text-decoration: none;
+    color: #000000;
+}
+.main-buttons button {
+    background-color: #D9D9D9;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 140%;
+    padding: 9.5px 6px;
+}
+.main-buttons button:active {
+    background-color: #a5a5a5;
+    border:none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 140%;
+    box-shadow: inset 0 2px 2px 0 #5a5a5a;
+    padding: 9.5px 6px;
+}
+.head-buttons button {
+    background-color: #2845BA;
+    color: #FFFFFF;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 2px 2px 2px 2px #6d6d6d;           
+}
+.head-buttons button:hover {
+    background-color: #2845BA;
+    color: #FFFFFF;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif; 
+    box-shadow:none;
+    cursor: pointer;
+}
+.head-buttons button:active {
+    background-color: #182B78;
+    color: #FFFFFF;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: inset 2px 2px 2px 2px #0e1c50;      
+}
+.head-buttons {
+    background-color: #D9D9D9; 
+    display: flex;
+    gap: 10px; 
+    margin-left: auto; 
+}
+.main-view {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.thumbnails {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+}
+
+.thumb {
+    width: 160px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.thumb:hover {
+    opacity: 0.8;
+    border-color: #ff0000; 
+}
+.laptop-description {
+    line-height: 1.2;
+    margin-left: 280px;
+    margin-right: 280px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.delivery-form {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 280px;
+    margin-right: 280px;
+}
+.delivery-form input, 
+.delivery-form select {
+    width: 550px;     
+    padding: 8px 12px;  
+    border-radius: 5px;
+    border: 1px solid #D9D9D9; 
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-top: 5px;      
+}
+.delivery-form button {
+    background-color: #2845BA;
+    color: #FFFFFF;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 2px 2px 2px 2px #6d6d6d;  
+}
+.delivery-form button:hover {
+    background-color: #2845BA;
+    color: #FFFFFF;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow:none;
+    cursor: pointer;
+}
+.delivery-form button:active {
+    background-color: #182B78;
+    color: #FFFFFF;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: inset 2px 2px 2px 2px #0e1c50;  
+}
+.faq-form {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 280px;
+    margin-right: 280px;
+}
+.faq-form summary{
+    font-size: 110%;
+    color: #182B78;
+}
+.faq-form details{
+    font-size: 110%;
+}
+.foot-site {
+    background-color: #D9D9D9; 
+    padding: 20px 600px;
+}
+.foot-upper {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 140%;
+    display: flex;
+    justify-content: space-around;
+}
+.foot-upper a {
+    color: #000000;
+    text-decoration: none;
+}
+.foot-upper a:hover {
+    color: #000000;
+    text-decoration: none;
+    cursor:pointer;
+    text-decoration:underline;
+}
+.foot-other {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 80%;
+    display: flex;
+    justify-content: center;
+}
